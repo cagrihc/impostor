@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+/* Vite + src yapısında sınıfların kesin taranması (utility CSS üretimi) */
+@source '../index.html';
+@source './**/*.{js,jsx}';
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+  body {
+    margin: 0;
+    background-color: #020617;
+    color: #f1f5f9;
+    -webkit-font-smoothing: antialiased;
+  }
+}
